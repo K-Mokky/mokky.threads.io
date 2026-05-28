@@ -7,7 +7,6 @@ Threads 게시글 업로드 자동화 관련 문서를 게시하는 정적 사�
 - 홈: https://www.threads.mokky.store/
 - 개인정보처리방침: https://www.threads.mokky.store/privacy/
 - 서비스 약관: https://www.threads.mokky.store/terms/
-- 데이터 삭제 안내: https://www.threads.mokky.store/data-deletion/
 
 ## GitHub Pages 설정
 
