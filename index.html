@@ -38,6 +38,12 @@
         color: #52525b;
       }
 
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+      }
+
       a {
         color: #2563eb;
         font-weight: 700;
@@ -65,7 +71,11 @@
     <main>
       <h1>mokky.threads.io</h1>
       <p>Threads 게시글 업로드 자동화 관련 문서를 게시하는 공간입니다.</p>
-      <a href="/privacy/">개인정보처리방침 보기</a>
+      <nav aria-label="문서 링크">
+        <a href="/privacy/">개인정보처리방침</a>
+        <a href="/terms/">서비스 약관</a>
+        <a href="/data-deletion/">데이터 삭제 안내</a>
+      </nav>
     </main>
   </body>
 </html>
